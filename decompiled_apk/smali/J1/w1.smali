@@ -1,0 +1,39 @@
+.class public abstract LJ1/w1;
+.super LW/g;
+.source "SourceFile"
+
+
+# static fields
+.field public static final synthetic y:I
+
+
+# instance fields
+.field public final v:Landroidx/appcompat/widget/AppCompatImageView;
+
+.field public final w:Landroidx/appcompat/widget/AppCompatTextView;
+
+.field public final x:Landroid/widget/FrameLayout;
+
+
+# direct methods
+.method public constructor <init>(LW/b;Landroid/view/View;Landroidx/appcompat/widget/AppCompatImageView;Landroidx/appcompat/widget/AppCompatTextView;Landroid/widget/FrameLayout;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-direct {p0, p1, p2, v0}, LW/g;-><init>(Ljava/lang/Object;Landroid/view/View;I)V
+
+    .line 5
+    iput-object p3, p0, LJ1/w1;->v:Landroidx/appcompat/widget/AppCompatImageView;
+
+    .line 7
+    iput-object p4, p0, LJ1/w1;->w:Landroidx/appcompat/widget/AppCompatTextView;
+
+    .line 9
+    iput-object p5, p0, LJ1/w1;->x:Landroid/widget/FrameLayout;
+
+    .line 11
+    return-void
+.end method

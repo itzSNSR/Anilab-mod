@@ -1,0 +1,3 @@
+*.idsig
+*.jar
+*-unsigned*
